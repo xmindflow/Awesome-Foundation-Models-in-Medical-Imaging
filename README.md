@@ -310,4 +310,19 @@ We strongly encourage authors of relevant works to make a pull request and add t
 **Foundation models for generalist medical artificial intelligence**<br>
 *Michael Moor, Oishi Banerjee, Zahra Shakeri Hossein Abad, Harlan M Krumholz, Jure Leskovec, Eric J Topol, Pranav Rajpurkar*<br>
 [12th Apr., 2023] [Nature, 2023]<br>
-[[Paper](https://www.nature.com/articles/s41586-023-05881-4)] 
+[[Paper](https://www.nature.com/articles/s41586-023-05881-4)]
+
+## Histology and Spatial Transcriptomics
+
+**DeepSpot: Leveraging Spatial Context for Enhanced Spatial Transcriptomics Prediction from H&E Images**<br>
+[[Paper]](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) [[Code]](https://github.com/ratschlab/DeepSpot)
+
+**DeepSpot2Cell: Predicting Virtual Single-Cell Spatial Transcriptomics from H&E images using Spot-Level Supervision**<br>
+[[Paper]](https://openreview.net/forum?id=ofCkwXQKaz) [[Code]](https://github.com/ratschlab/DeepSpot2Cell)
+
+**DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology**<br>
+[[Paper]](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1) [[Code]](https://github.com/ratschlab/DeepSpotM)
+
+**AESTETIK: AutoEncoder for Spatial Transcriptomics Expression with Topology and Image Knowledge**<br>
+[[Paper]](https://doi.org/10.1093/bioinformatics/btag316) [[Code]](https://github.com/ratschlab/aestetik)
+
