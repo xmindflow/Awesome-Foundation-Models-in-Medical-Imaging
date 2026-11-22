@@ -323,6 +323,15 @@ We strongly encourage authors of relevant works to make a pull request and add t
 **DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology**<br>
 [[Paper]](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1) [[Code]](https://github.com/ratschlab/DeepSpotM)
 
+**Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs**<br>
+[[Paper]](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1) [[Code]](https://github.com/ratschlab/projects2026-kidney-kpmp-analysis)
+
+**KPMP virtual spatial transcriptomics atlas: DeepSpot-M predicted spatial gene expression (19,338 genes) for 1,534 H&E kidney biopsy slides from 476 KPMP participants**<br>
+[[Dataset]](https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas) [[Paper]](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
+
+**KPMP Xenium virtual spatial transcriptomics: DeepSpot-M predicted spatial gene expression (19,338 genes) for ~1.64M cells in 49 H&E sections of KPMP Xenium kidney biopsies**<br>
+[[Dataset]](https://huggingface.co/datasets/ratschlab/KPMP_Xenium_virtual_spatial_transcriptomics) [[Paper]](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
+
 **AESTETIK: AutoEncoder for Spatial Transcriptomics Expression with Topology and Image Knowledge**<br>
 [[Paper]](https://doi.org/10.1093/bioinformatics/btag316) [[Code]](https://github.com/ratschlab/aestetik)
 
