@@ -277,6 +277,11 @@ We strongly encourage authors of relevant works to make a pull request and add t
 ---
 #### Generalist
 
+**Lingshu: A Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning**<br>
+*Weiwen Xu, Hou Pong Chan, Long Li, Mahani Aljunied, Ruifeng Yuan, Jianyu Wang, Chenghao Xiao, Guizhen Chen, Chaoqun Liu, Zhaodonghui Li, Yu Sun, Junao Shen, Chaojun Wang, Jie Tan, Deli Zhao, Tingyang Xu, Hao Zhang, Yu Rong*<br>
+[8th Jun., 2025][TPAMI, 2025]<br>
+[[Paper](https://arxiv.org/abs/2506.07044)] [[Models](https://huggingface.co/lingshu-medical-mllm)]<br>
+
 **A foundation model for generalizable disease detection from retinal images**<br>
 *Yukun Zhou, Mark A. Chia, Siegfried K. Wagner, Murat S. Ayhan, Dominic J. Williamson, Robbert R. Struyven, Timing Liu, Moucheng Xu, Mateo G. Lozano, Peter Woodward-Court, Yuka Kihara, Andre Altmann, Aaron Y. Lee, Eric J. Topol, Alastair K. Denniston, Daniel C. Alexander, Pearse A. Keane*<br>
 [5th Oct., 2023] [Nature, 2023]<br>
